@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>My Portfolio</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h1>Hello, I'm Payal</h1>
+        <h3>BSc Computer Science Student</h3>
+        <p>Welcome to my personal portfolio website.</p>
+    </section>
+    <section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! My name is Payal Misal.
+        I am a BSc Computer Science student.
+        I am interested in Web Development
+        and learning new technologies.
+    </p>
+    <a href="resume.pdf" download class="resume-btn">
+    Download Resume
+</a>
+</section>
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div>
+        <p>HTML</p>
+        <p>CSS</p>
+        <p>JavaScript</p>
+        <p>Python</p>
+        <p>Java</p>
+    </div>
+</section>
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project">
+        <h3>Student Performance Analytical System</h3>
+        <p>A project to analyze student academic performance.</p>
+    </div>
+
+    <div class="project">
+        <h3>MahaKrishi</h3>
+        <p>A project to provide useful information to farmers.</p>
+    </div>
+</section>
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <p>Email: your-email@gmail.com</p>
+    <p>Location: Pune, Maharashtra</p>
+    <p>Thank you for visiting my portfolio!</p>
+    <form id="contactForm">
+    <input type="text" placeholder="Your Name" required>
+
+    <input type="email" placeholder="Your Email" required>
+
+    <textarea placeholder="Your Message" required></textarea>
+
+    <button type="submit">Send Message</button>
+</form>
+</section>
+<footer>
+    <p>© 2026 Payal Misal. All Rights Reserved.</p>
+    <p>Made with ❤️ by Payal</p>
+</footer>
+</body>
+<script src="script.js"></script>
+</html>
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+nav a:hover {
+    color: #ffd700;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-8px);
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#skills p:hover {
+    background: #333;
+    transform: scale(1.1);
+    transition: 0.3s;
+}
